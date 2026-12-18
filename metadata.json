@@ -1,0 +1,6 @@
+{
+  "name": "DrawMate",
+  "description": "Offline camera-assisted drawing and tracing studio for reproducing photos and sketches on physical paper.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
